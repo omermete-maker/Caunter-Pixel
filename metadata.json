@@ -1,0 +1,8 @@
+{
+  "name": "Caunter-Pixel",
+  "description": "Gerçekçi PBR grafiklere ve WebSocket tabanlı çevrimiçi çok oyunculu sürüşe sahip açık dünya araba oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
